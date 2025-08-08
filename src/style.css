@@ -123,9 +123,10 @@ nav .sign-in-btn a:hover {
 }
 .pillar-section .pillar-boxes {
   display: flex;
+  flex-wrap: wrap;
   align-items: stretch;
   justify-content: space-between;
-  gap: 20px;
+  /* gap: 20px; */
 }
 .pillar-section .pillar-boxes .pillar-box {
   border: 1px solid rgba(14, 14, 14, 0.15);
